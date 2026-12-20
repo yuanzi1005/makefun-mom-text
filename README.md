@@ -4,13 +4,19 @@
 [![rank](https://make.fun/badge/u-namduong-dev1809-mom-just-learned-to-text-the-one-f98f76f8/yuanzi1005/makefun-mom-text/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-mom-just-learned-to-text-the-one-f98f76f8/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-mom-just-learned-to-text-the-one-f98f76f8)
 [![reward](https://make.fun/badge/u-namduong-dev1809-mom-just-learned-to-text-the-one-f98f76f8/yuanzi1005/makefun-mom-text/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-mom-just-learned-to-text-the-one-f98f76f8?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-mom-just-learned-to-text-the-one-f98f76f8)
 
-One mom-texting one-liner written to `/output/entry.txt`, for the make.fun bounty "Mom Just Learned to Text: The One-Liner".
+A single text from a mom who has just learned to text: caps lock
+stuck on, a favourite-child confession, and the whole thing sent
+to the family group chat by mistake. The script writes that line
+to `/output/entry.txt` and echoes it, for the make.fun bounty
+"Mom Just Learned to Text: The One-Liner".
 
-## Run it
+## Running it
 
 ```sh
 python3 main.py
 ```
+
+No dependencies beyond the Python 3 standard library.
 
 ---
 
